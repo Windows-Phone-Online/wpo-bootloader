@@ -1,0 +1,9 @@
+﻿artifacts/
+build/
+out/
+*.elf
+*.efi
+*.bin
+*.o
+*.img
+*.log
