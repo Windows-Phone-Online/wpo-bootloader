@@ -102,7 +102,7 @@ On devices where UEFI key input is edge-triggered, holding Volume Down from powe
 
 ## 6. Building
 
-**Prerequisites:** [WPO-Builder](https://github.com/Windows-Phone-Online/WPO-Builder) with .NET 11 SDK, or `arm-none-eabi-gcc` and `WPO-Boot` from [WPO-Tools](https://github.com/Windows-Phone-Online/WPO-Tools).
+**Prerequisites:** [WPO-Builder](https://github.com/Windows-Phone-Online/wpo-builder) with .NET 11 SDK, or `arm-none-eabi-gcc` and `WPO-Boot` from [WPO-Tools](https://github.com/Windows-Phone-Online/wpo-tools).
 
 ```sh
 # Recommended: build via WPO-Builder
@@ -121,11 +121,11 @@ WPO-Boot build-efi WPO-Bootloader.elf WPO-Bootloader.efi
 
 ## 7. Companion Repositories
 
-- Operating system: [LUMOS](https://github.com/Open-System-Query/LUMOS)
-- Host servicing and flashing tools: [WPO-Tools](https://github.com/Windows-Phone-Online/WPO-Tools)
-- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/WPO-Linux-Core)
-- Cross-platform builder: [WPO-Builder](https://github.com/Windows-Phone-Online/WPO-Builder)
-- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/WPO-Device-Nokia-Lumia-1520)
+- Operating system: [LUMOS](https://github.com/Open-System-Query/lumos)
+- Host servicing and flashing tools: [WPO-Tools](https://github.com/Windows-Phone-Online/wpo-tools)
+- Shared Linux early userspace: [WPO-Linux-Core](https://github.com/Windows-Phone-Online/wpo-linux-core)
+- Cross-platform builder: [WPO-Builder](https://github.com/Windows-Phone-Online/wpo-builder)
+- Reference device BSP: [WPO-Device-Nokia-Lumia-1520](https://github.com/Windows-Phone-Online/wpo-device-nokia-lumia-1520)
 
 ---
 
